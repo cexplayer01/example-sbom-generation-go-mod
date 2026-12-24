@@ -32,4 +32,3 @@ jobs:
           sbomVersion: ""
           sbomName: testing-go-mod-name
           sbom-output: cyclonedx-json
- 
